@@ -1,0 +1,15 @@
+{
+  "alwaysUpdateLinks": true,
+  "showLineNumber": true,
+  "attachmentFolderPath": "__Attachments__",
+  "spellcheck": false,
+  "smartIndentList": false,
+  "autoConvertHtml": false,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "__Inbox__",
+  "userIgnoreFilters": [
+    "__Attachments__/"
+  ],
+  "showIndentGuide": false,
+  "showInlineTitle": false
+}

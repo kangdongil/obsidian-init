@@ -1,0 +1,13 @@
+{
+  "textFontFamily": "JetBrains Mono",
+  "baseFontSize": 15,
+  "enabledCssSnippets": [
+    "latex",
+    "clean-embed",
+    "base",
+    "callout-no-title"
+  ],
+  "interfaceFontFamily": "Noto Sans KR",
+  "monospaceFontFamily": "D2Coding",
+  "cssTheme": "Minimal"
+}

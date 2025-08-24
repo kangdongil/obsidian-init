@@ -1,0 +1,47 @@
+{
+  "palette": {
+    "seed": 0,
+    "selected": "adaptive-soft",
+    "custom": "e12729-f37324-f8cc1b-72b043-007f4e"
+  },
+  "mixColors": true,
+  "transition": true,
+  "accessibility": {
+    "highTextContrast": false
+  },
+  "knownTags": {
+    "include": 1,
+    "selfcare": 2,
+    "routine": 3,
+    "routine/biweekly": 1,
+    "automation": 4,
+    "obsidian": 5,
+    "obsidian/customize": 1,
+    "programming": 6,
+    "programming/cpp": 1,
+    "task": 7,
+    "vscode": 8,
+    "vscode-extensions": 9,
+    "programming/js": 2,
+    "project": 10,
+    "relationship": 11,
+    "self-care": 12,
+    "diet": 13,
+    "health": 14,
+    "boost": 15,
+    "luxury": 16,
+    "programming/py": 3,
+    "placebo": 17,
+    "environment": 18,
+    "environment/online": 1,
+    "progamming": 19,
+    "progamming/cpp": 1,
+    "blah": 20,
+    "dabble": 21,
+    "obsidian/base": 2,
+    "obsidian/styles": 3,
+    "keyboard": 22,
+    "cloud-archive": 23
+  },
+  "_version": 3
+}

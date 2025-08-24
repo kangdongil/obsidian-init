@@ -1,0 +1,25 @@
+* body {
+  --h1-size: 1.5em;
+  --h2-size: 1.1em;
+}
+
+/* Tweak header spacing */
+.cm-s-obsidian .cm-line.HyperMD-header {
+  padding-block: calc(var(--p-spacing) * 0.25);
+}
+
+/* Space after # in tag */
+span.cm-formatting-hashtag {
+  margin-left: 0.3em;
+}
+
+/* Remove embed line */
+body {
+  --embed-border-start: none;
+  --embed-padding: 0;
+}
+
+/* Remove embed title */
+.internal-embed .markdown-embed-title {
+  display: none;
+}
